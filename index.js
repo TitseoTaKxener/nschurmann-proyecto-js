@@ -1,8 +1,9 @@
 const fn = () => {
     const miString = "soy un string!"
-    let b = miString + "muy feliz"
-    console.log(b)
-    
+    // let b = miString + "muy feliz"
+    // console.log(b)
+    // console.log('HOLA MUNDO');
+    CLG
 }
 
 fn()
